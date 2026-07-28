@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+</head>
+<body>
+
+<h2>Register for Event</h2>
+
+<form action="register" method="post">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
+<h2>Create Event</h2>
+
+<form action="/createEvent" method="post">
+    Event Name: <input type="text" name="eventName"><br><br>
+    Date: <input type="text" name="date"><br><br>
+    <input type="submit" value="Create Event">
+</form>
+
+<br>
+<a href="/events">View Events</a>
